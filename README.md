@@ -4,6 +4,10 @@ judul = ["Laskar Pelangi", "Bumi Manusia", "Filosofi Teras"]
 penulis = ["Andrea Hirata", "Pramoedya", "Henry Manampiring"]
 status = ["Tersedia", "Tersedia", "Dipinjam"]
 
+## USE CASE DIAGRAM
+![](use-case.png)
+
+
 jumlah = 3
 
 # Menampilkan buku
