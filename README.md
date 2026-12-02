@@ -26,9 +26,9 @@ Aplikasi Perpustakaan Mini adalah program berbasis terminal sederhana untuk menc
 ### Hapus data buku
 ![](Screenshot-2026-12-02-112332.png)
 ### Peminjaman buku
-![]()
+![](Screenshot-2026-12-02-112603.png)
 ### Pengembaliaan buku
-![]()
+![](Screenshot-2026-12-02-112618.png)
 
 ## USE CASE DIAGRAM
 ![](use-case.png)
