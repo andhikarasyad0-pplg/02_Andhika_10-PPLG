@@ -17,7 +17,9 @@ Aplikasi Perpustakaan Mini adalah program berbasis terminal sederhana untuk menc
 * **Pengembalian Buku :** Mengubah status buku dari Dipinjam kembali menjadi Tersedia.
 
 ## Mochup
-![](Screenshot-2026-12-02-112232.png).
+![](Screenshot-2026-12-02-112232.png)
+![](Screenshot-2026-12-02-112258.png)
+![](Screenshot-2026-12-02-112315.png)
 
 ## USE CASE DIAGRAM
 ![](use-case.png)
