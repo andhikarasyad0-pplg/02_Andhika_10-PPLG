@@ -16,10 +16,19 @@ Aplikasi Perpustakaan Mini adalah program berbasis terminal sederhana untuk menc
 * **Peminjaman Buku :** Mengubah status buku dari Tersedia menjadi Dipinjam.
 * **Pengembalian Buku :** Mengubah status buku dari Dipinjam kembali menjadi Tersedia.
 
-## Mochup
+## Mockup
+### Menu Utama
 ![](Screenshot-2026-12-02-112232.png)
+### 
 ![](Screenshot-2026-12-02-112258.png)
+###
 ![](Screenshot-2026-12-02-112315.png)
+###
+![]()
+###
+![]()
+###
+![]()
 
 ## USE CASE DIAGRAM
 ![](use-case.png)
